@@ -171,7 +171,7 @@ kp_1, kd_1, kw_1 = calculate_factors(1)
 E_ph = 4.44 * freq * flux * turns_phase * kw_1
 
 # --- Section 2: Rotor Type & Dynamic Structural Analysis ---
-st.header(L("⚙️ 2. Rotor Selection & Dynamic Structural Analysis", "⚙️ 2. اختيار العضو الدوار والتحليل الإنشائي الديناميكي"))
+st.header(L(" 2. Rotor Selection & Dynamic Structural Analysis", " 2. اختيار العضو الدوار والتحليل الإنشائي الديناميكي"))
 
 col_rotor_sel, col_rotor_visual = st.columns([2, 3])
 
@@ -296,7 +296,7 @@ with col_rotor_visual:
 st.write("---")
 
 # --- Section 3: Performance Metrics (KPI Board) ---
-st.header(L("📊 3. Fundamental Voltage Waveform Analysis (n = 1)", "📊 3. تحليل موجة الجهد الأساسية (n = 1)"))
+st.header(L(" 3. Fundamental Voltage Waveform Analysis (n = 1)", " 3. تحليل موجة الجهد الأساسية (n = 1)"))
 
 m_col1, m_col2, m_col3, m_col4 = st.columns(4)
 
@@ -396,7 +396,7 @@ with col_chart:
 st.write("---")
 
 # --- Section 5: Stator Winding Layout Chart (NEW) ---
-st.header(L("🧵 5. Stator Winding Layout Chart", "🧵 5. مخطط توزيع لفات العضو الثابت"))
+st.header(L(" 5. Stator Winding Layout Chart", " 5. مخطط توزيع لفات العضو الثابت"))
 st.markdown(L(
     "Interactive slot-by-slot allocation of the three phases (A, B, C), built from the standard 60° phase-belt "
     "method and your actual chorded coil span (double-layer winding assumption).",
@@ -468,7 +468,7 @@ st.markdown(f'<div class="disclaimer-note">{L("Assumption: symmetric double-laye
 st.write("---")
 
 # --- Section 6: Reactance Estimation (Xd & Xq) (NEW) ---
-st.header(L("🧲 6. Reactance Estimation (Xd & Xq)", "🧲 6. تقدير الممانعات المحورية (Xd و Xq)"))
+st.header(L(" 6. Reactance Estimation (Xd & Xq)", " 6. تقدير الممانعات المحورية (Xd و Xq)"))
 st.markdown(L(
     "Approximate magnetizing (armature-reaction) reactance for the direct (d) and quadrature (q) axes, "
     "based on classical air-gap MMF/permeance theory. This is an educational estimate — it ignores saturation, "
